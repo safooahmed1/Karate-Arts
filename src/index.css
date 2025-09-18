@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.Fhero {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 140px;
+  line-height: 144px;
+  letter-spacing: -7.5px;
+  text-align: center;
+  width: 1126;
+  height: 288;
+  opacity: 1;
+}
+
+.Fcontent {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 34px;
+  line-height: 40px;
+  letter-spacing: -1px;
+}
+
+.rowS {
+  display: flex;
+  align-items: center;
+  width: 1280;
+  height: 104;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  opacity: 1;
+  border-bottom-width: 1px;
+}
+
+.hTitte {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 22px;
+  line-height: 38px;
+  letter-spacing: 0px;
+}
+
+.btnF {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 34px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.btnL {
+  width: 1280;
+  height: 62;
+  padding-top: 14px;
+  padding-right: 28px;
+  padding-bottom: 14px;
+  padding-left: 28px;
+  gap: 8px;
+  opacity: 1;
+  border-width: 2px;
+  border-radius: 39px;
+  border-color: #282828;
+}
+
+.imgF {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.6px;
+}
+
+.imgw {
+  width: 624px;
+  height: 513px;
+}
+
+.laFont {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 42px;
+  line-height: 46px;
+  letter-spacing: -2px;
+}
+
+.teemFont {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0px;
+}
+
+.prImg {
+  width: 296px;
+  height: 282px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+
+.prImg img {
+  width: 724px;
+  height: 481px;
+  margin-top: -44px;
+  /* margin-left: -200px; */
+  object-fit: cover;
+  object-position: center;
+  mix-blend-mode: luminosity;
+}
+
+.flt {
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+  mix-blend-mode: luminosity;
+}
+
+.bgCTA {
+  background-image: url("./assets/bgCTA.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+}
+
+.TfCTA {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 98px;
+  line-height: 104px;
+  letter-spacing: -4.5px;
+  text-align: center;
+}
+
+.PfCTA {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 38px;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.Fcopyright {
+  color: #bdbdbd;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  text-align: center;
+}
